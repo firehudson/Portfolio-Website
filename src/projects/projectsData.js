@@ -1,3 +1,5 @@
+// TODO: replace with an Aether Legals screenshot (placeholder image for now)
+import aetherLegals from 'assets/frontendArchitecture.jpg';
 import dechea from 'assets/10-Dechea.jpg';
 import mercanis from 'assets/20-mercanis.png';
 import santiment from 'assets/9-Santiment.jpg';
@@ -7,6 +9,23 @@ import AuthBuddy from 'assets/AuthBuddy.jpg';
 import AlphaVantageChartVideo from 'assets/project-demo/alpha-vantage-chart-demo.mp4';
 import AlphaVantageChart from 'assets/AlphaVantageChart.jpg';
 export const projectData = [
+    {
+        id: 'AetherLegals',
+        title: 'Aether Legals',
+        role: 'Sr. Frontend Engineer',
+        brief: 'Aether Legals is an AI legal platform covering contract generation, AI document review, and client onboarding.',
+        overview: 'Aether Legals is an AI legal platform that helps companies generate contracts, review legal documents with AI, and onboard as clients, with a lawyer-facing dashboard for review.',
+        Features: [
+            'Built and maintained the SuperDoc document editor integration, owning iframe embedding, clause-level click UX, and editor/host synchronization with the platform micro-frontend.',
+            'Designed and shipped a chat-based contract assistant with a sub-agent orchestrator architecture, enabling template-driven contract generation (IP assignment, counter agreements) with field inference from conversational input, taken from prototype to demo-ready.',
+            'Built Companies House pre-fill and website-scraping autofill flows to reduce onboarding friction, plus a persistent multi-step legal-identity onboarding journey that fixed state loss on exit and re-entry.',
+            'Rebuilt the voice-driven onboarding experience (OpenAI Realtime API) with a modernized, animation-led UI.',
+            'Led UI/UX cleanup and accuracy fixes on the AI document-review output (Canopy) ahead of investor demos and a live client deal, reducing verbosity and surfacing key flags (e.g. liquidation preference) more clearly.'
+        ],
+        justify: 'As Sr. Frontend Engineer, I own frontend architecture across onboarding, the contract editor, and the review dashboard, work directly with the founding team on product direction, and introduced Claude Code and AI-assisted PR review to the team.',
+        link: 'https://aetherlegals.com/',
+        imageUrl: aetherLegals
+    },
     {
         id: 'Mercanis',
         title: 'Mercanis',
@@ -19,7 +38,7 @@ export const projectData = [
             'Collaborated closely with product and design to deliver clean, intuitive interfaces over inherently complex business logic.',
             'Integrated Claude Code into the development workflow to accelerate feature delivery and maintain consistent code quality.'
         ],
-        justify: 'As Sr. Frontend Engineer, I architect and develop scalable frontend features, conduct thorough PR reviews, and collaborate with cross-functional teams to translate complex AI-driven procurement workflows into intuitive user-facing interfaces.',
+        justify: 'As Sr. Frontend Engineer, I built scalable frontend features, conducted thorough PR reviews, and collaborated with cross-functional teams to translate complex AI-driven procurement workflows into intuitive user-facing interfaces.',
         link: 'https://www.mercanis.com/',
         imageUrl: mercanis
     },
@@ -30,7 +49,7 @@ export const projectData = [
         brief: 'Dechea is a modern dental practice platform designed to keep patients at the center of care. The application allows for the rapid creation of medical findings and cost estimates in under 10 minutes.',
         overview: 'Dechea is a modern dental practice platform designed to keep patients at the center of care. The application allows for the rapid creation of medical findings and cost estimates in under 10 minutes.',
         Features: [
-            'Developed a patient-centric platform that enhances user experience with GDPR-compliant patient file management.',
+            'Built GDPR-compliant patient file management flows supporting medical findings and cost-estimate generation.',
             'Authored and integrated browser automation test cases into the pipeline, ensuring the identification of failing features before production deployment.',
             'Developed components tested for cross-browser compatibility using tools like BrowserStack.'
         ],
@@ -47,7 +66,8 @@ export const projectData = [
         Features: [
             'Built the Santiment web app using SanUI, a core component library for small, reusable React components.',
             'Created robust, reusable components adhering to TDD principles, resulting in reduced testing time.',
-            'Implemented Storybook for improved collaboration efficiency among 10+ developers on concurrent projects.'
+            'Implemented Storybook for improved collaboration efficiency among 10+ developers on concurrent projects.',
+            'Designed responsive layouts optimized across screen sizes, ensuring cross-browser compatibility.'
         ],
         justify: 'As a Frontend Developer, I was responsible for creating robust UI components, adhering to TDD principles, and promoting collaboration among team members, designing responsive layouts optimized across various screen sizes.',
         link: 'https://app.santiment.net',

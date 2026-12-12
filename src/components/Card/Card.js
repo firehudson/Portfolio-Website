@@ -3,7 +3,7 @@ import styles from './Card.module.css';
 import { Image } from 'components/Image';
 import { media } from 'utils/style';
 import { Button } from 'components/Button';
-export default function Card({ title, role, brief, justify, imageUrl }) {
+export default function Card({ id, title, role, brief, justify, imageUrl }) {
 
     return (
         <div className={styles.Card}>
@@ -24,7 +24,7 @@ export default function Card({ title, role, brief, justify, imageUrl }) {
                 </p>
                 <p>{justify}</p>
 
-                <Button secondary iconHoverShift icon="chevronRight" href={`/project/Projects/${title}`} style={{ marginLeft: '16px', border: 'none', width: 'fit-content', alignSelf: 'flex-start' }}>
+                <Button secondary iconHoverShift icon="chevronRight" href={`/project/Projects/${id}`} style={{ marginLeft: '16px', border: 'none', width: 'fit-content', alignSelf: 'flex-start' }}>
                     Know more
                 </Button>
             </div>

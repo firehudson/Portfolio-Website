@@ -20,14 +20,15 @@ const ProfileText = ({ visible, titleId }) => (
       <DecoderText text="Hi there" start={visible} delay={500} />
     </Heading>
     <Text className={styles.description} data-visible={visible} size="l" as="p">
-      I&apos;m a Senior Frontend Engineer with 7+ years of experience building scalable, high-performance web
-      applications using React and TypeScript. I thrive in remote, async-first environments and have a proven
+      I&apos;m an AI-native Senior Frontend Engineer with 7+ years of experience building scalable,
+      high-performance web applications using React and TypeScript. I thrive in remote, async-first environments and have a proven
       track record of leading frontend architecture decisions, mentoring engineers, and driving best practices
       across large, evolving codebases.
     </Text>
     <Text className={styles.description} data-visible={visible} size="l" as="p">
-      I actively integrate AI-assisted development tools — including Claude Code and Cursor — into my daily
-      workflows to improve throughput and code quality. My core stack includes:
+      I embed AI tooling like Claude Code directly into team workflows to compress delivery cycles, from
+      day-to-day development to AI-assisted PR review. Lately I&apos;ve been building AI-first products too:
+      chat-based contract generation, AI document review, and voice-driven onboarding. My core stack includes:
       <div className={styles.listContainer}>
         <Text data-visible={visible} size="l" as="p">
           • React.js, Next.js, Svelte.js

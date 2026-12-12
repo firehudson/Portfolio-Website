@@ -109,7 +109,7 @@ export function Intro({ id, sectionRef, disciplines, scrollIndicatorHidden, ...r
               </Heading>
               <div className={styles.about}>
                 <Text as="h4" weight="regular">
-                  Senior Frontend Engineer with 7+ years of experience building scalable, high-performance web applications using React and TypeScript. Experienced in remote, async-first environments collaborating with distributed teams. Proven track record of leading frontend architecture decisions, mentoring engineers, and driving best practices across large codebases.
+                  AI-native Senior Frontend Engineer with 7+ years of experience building scalable, high-performance web applications using React and TypeScript, and embedding tools like Claude Code directly into team workflows to compress delivery cycles. Experienced in remote, async-first environments collaborating with distributed teams. Proven track record of leading frontend architecture decisions, mentoring engineers, and driving best practices across large codebases.
                 </Text>
               </div>
 

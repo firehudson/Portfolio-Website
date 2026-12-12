@@ -92,7 +92,7 @@ export const Home = () => {
     <div className={styles.home}>
       <Meta
         title="Sr. Frontend Engineer"
-        description="Portfolio of Aditya Vaishnav — a Senior Frontend Engineer with 7+ years of experience building scalable, high-performance web applications using React and TypeScript."
+        description="Portfolio of Aditya Vaishnav — an AI-native Senior Frontend Engineer with 7+ years of experience building scalable, high-performance web applications using React and TypeScript."
       />
       <Intro
         id="intro"

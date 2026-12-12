@@ -25,6 +25,7 @@ export default function Project() {
             {projectData.map((project, index) => (
               <Card
                 key={index}
+                id={project.id}
                 title={project.title}
                 role={project.role}
                 imageUrl={project.imageUrl}

@@ -93,9 +93,9 @@ const ExperiencePost = ({
             {duration}
           </Text>
           <Text size={featured ? 'l' : 's'} as="p">
-            {abstract.split('-').map((data, index) => (
+            {abstract.split(/\s-\s/).map((data, index, items) => (
               <div key={index}>
-                {index < abstract.split('-').length - 1 ? (
+                {index < items.length - 1 ? (
                   <div className={styles.dataContainer}>
                     -
                     <div>{data}</div>
